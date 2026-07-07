@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex Carter | Full Stack Software Engineer</title>
+    <meta name="description" content="Portfolio of Alex Carter, a Full Stack Software Engineer specializing in scalable web applications, React, Node.js, and database design.">
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Sticky Header & Navigation -->
+    <header class="site-header">
+        <div class="nav-container">
+            <a href="#home" class="logo" aria-label="Alex Carter Portfolio Home">
+                <span class="logo-accent">&lt;</span>Alex<span class="logo-accent"> /&gt;</span>
+            </a>
+            
+            <button class="menu-toggle" aria-expanded="false" aria-label="Toggle navigation menu" id="menuToggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            
+            <nav class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#experience" class="nav-link">Experience</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section reveal-item">
+            <div class="hero-content">
+                <p class="hero-subtitle">Hi, my name is</p>
+                <h1 class="hero-title">Alex Carter.</h1>
+                <h2 class="hero-tagline">I build scalable solutions for the web.</h2>
+                <p class="hero-description">
+                    I am a Full Stack Software Engineer focused on crafting clean, high-performance, and visually stunning applications. Currently developing intuitive digital experiences from concept to deployment.
+                </p>
+                <div class="hero-ctas">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <!-- Abstract glowing accent circle inside visual area -->
+                <div class="glow-sphere"></div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section reveal-item">
+            <div class="section-container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>
+                            Hello! I'm Alex, a software engineer who loves turning complex problems into elegant, user-friendly digital solutions. My journey in web development started back in university, and since then, I've had the opportunity to build products for startups and established businesses alike.
+                        </p>
+                        <p>
+                            My approach focuses on writing maintainable, clean code, optimizing database query performance, and implementing responsive, accessible user interfaces. I stay up-to-date with industry best practices and enjoy collaborating in agile teams to ship high-quality software.
+                        </p>
+                        <p>
+                            Outside of coding, you'll find me exploring new technologies, contributing to open-source tools, reading technical blogs, or hiking outdoors.
+                        </p>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat-card">
+                            <span class="stat-number">3+</span>
+                            <span class="stat-label">Years Experience</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-number">15+</span>
+                            <span class="stat-label">Projects Completed</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-number">5+</span>
+                            <span class="stat-label">Happy Clients</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section reveal-item">
+            <div class="section-container">
+                <h2 class="section-title">Technical Skills</h2>
+                <div class="skills-grid">
+                    <!-- Frontend Card -->
+                    <div class="skill-category">
+                        <div class="category-header">
+                            <svg class="category-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                                <line x1="8" y1="21" x2="16" y2="21"></line>
+                                <line x1="12" y1="17" x2="12" y2="21"></line>
+                            </svg>
+                            <h3>Frontend Development</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li>
+                                <span class="skill-name">HTML5 / CSS3</span>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 95%;"></div></div>
+                            </li>
+                            <li>
+                                <span class="skill-name">JavaScript (ES6+)</span>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 90%;"></div></div>
+                            </li>
+                            <li>
+                                <span class="skill-name">React / Next.js</span>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 85%;"></div></div>
+                            </li>
+                            <li>
+                                <span class="skill-name">Responsive Web Design</span>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 95%;"></div></div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Backend Card -->
+                    <div class="skill-category">
+                        <div class="category-header">
+                            <svg class="category-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                                <path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"></path>
+                            </svg>
+                            <h3>Backend & Databases</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li>
+                                <span class="skill-name">Node.js / Express</span>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 88%;"></div></div>
+                            </li>
+                            <li>
+                                <span class="skill-name">RESTful APIs</span>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 92%;"></div></div>
+                            </li>
+                            <li>
+                                <span class="skill-name">PostgreSQL / MongoDB</span>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 80%;"></div></div>
+                            </li>
+                            <li>
+                                <span class="skill-name">GraphQL</span>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 75%;"></div></div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Tools & DevOps Card -->
+                    <div class="skill-category">
+                        <div class="category-header">
+                            <svg class="category-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="3"></circle>
+                                <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+                            </svg>
+                            <h3>Tools & Systems</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li>
+                                <span class="skill-name">Git & GitHub</span>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 90%;"></div></div>
+                            </li>
+                            <li>
+                                <span class="skill-name">Docker</span>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 80%;"></div></div>
+                            </li>
+                            <li>
+                                <span class="skill-name">Amazon Web Services (AWS)</span>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 70%;"></div></div>
+                            </li>
+                            <li>
+                                <span class="skill-name">Linux / CLI</span>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 85%;"></div></div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section reveal-item">
+            <div class="section-container">
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <article class="project-card">
+                        <div class="project-content">
+                            <h3 class="project-name">SaaS Analytics Dashboard</h3>
+                            <p class="project-description">
+                                A real-time data metrics visualization tool designed for subscription-based startups. Features dynamic interactive charting, user segmentation, and revenue forecasting algorithms.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">Next.js</span>
+                                <span class="tech-tag">Recharts</span>
+                                <span class="tech-tag">Tailwind</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn-link" aria-label="View source code on GitHub">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="link-icon"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                    GitHub
+                                </a>
+                                <a href="https://example.com" target="_blank" rel="noopener noreferrer" class="btn-link" aria-label="View live demo of SaaS Analytics Dashboard">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="link-icon"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                                    Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2 -->
+                    <article class="project-card">
+                        <div class="project-content">
+                            <h3 class="project-name">E-Commerce API Service</h3>
+                            <p class="project-description">
+                                A highly scalable RESTful API microservice designed to support millions of transaction payloads. Features bulletproof JWT-based auth, secure Stripe webhooks, and Redis-backed caching layers.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Node.js</span>
+                                <span class="tech-tag">Express</span>
+                                <span class="tech-tag">PostgreSQL</span>
+                                <span class="tech-tag">Redis</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn-link" aria-label="View source code on GitHub">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="link-icon"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                    GitHub
+                                </a>
+                                <a href="https://example.com" target="_blank" rel="noopener noreferrer" class="btn-link" aria-label="View live demo of E-Commerce API Service">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="link-icon"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                                    Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 3 -->
+                    <article class="project-card">
+                        <div class="project-content">
+                            <h3 class="project-name">Collaborative Task Board</h3>
+                            <p class="project-description">
+                                A real-time kanban workflow collaboration application. Users can assign cards, drag and drop columns, leave live comments, and synchronize status changes instantly across web sessions.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">Node.js</span>
+                                <span class="tech-tag">Socket.io</span>
+                                <span class="tech-tag">MongoDB</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn-link" aria-label="View source code on GitHub">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="link-icon"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                    GitHub
+                                </a>
+                                <a href="https://example.com" target="_blank" rel="noopener noreferrer" class="btn-link" aria-label="View live demo of Collaborative Task Board">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="link-icon"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                                    Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience & Education Section -->
+        <section id="experience" class="timeline-section reveal-item">
+            <div class="section-container">
+                <h2 class="section-title">My Journey</h2>
+                <div class="timeline">
+                    <!-- Timeline Item 1 -->
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-info">
+                            <span class="timeline-date">2024 - Present</span>
+                            <h3 class="timeline-title">Freelance Full Stack Developer</h3>
+                            <p class="timeline-subtitle">Independent Contractor</p>
+                        </div>
+                        <div class="timeline-content">
+                            <p>Architecting customized digital solutions and building high-performance websites for startups. Implementing responsive frontends, configuring secure cloud services, and automating developer workflows.</p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 2 -->
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-info">
+                            <span class="timeline-date">2022 - 2024</span>
+                            <h3 class="timeline-title">Associate Software Engineer</h3>
+                            <p class="timeline-subtitle">TechCorp Solutions</p>
+                        </div>
+                        <div class="timeline-content">
+                            <p>Collaborated closely within agile teams to design and build RESTful API systems. Reduced API response times by 20% through queries optimizations and database caching layers in Postgres.</p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 3 -->
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-info">
+                            <span class="timeline-date">2018 - 2022</span>
+                            <h3 class="timeline-title">B.S. in Computer Science</h3>
+                            <p class="timeline-subtitle">Metro State University</p>
+                        </div>
+                        <div class="timeline-content">
+                            <p>Graduated with Honors. Focused curriculum on algorithms, database management systems, data structures, and human-computer interaction principles.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section reveal-item">
+            <div class="section-container">
+                <h2 class="section-title">Let's Connect</h2>
+                <div class="contact-card">
+                    <p class="contact-pitch">
+                        I am currently open to new career opportunities, freelance collaborations, or simply discussing tech. Drop me a line and I'll get back to you!
+                    </p>
+                    <div class="contact-links">
+                        <!-- Email Link -->
+                        <a href="mailto:alex.carter@example.com" class="contact-btn email-btn" aria-label="Send email to Alex Carter">
+                            <svg class="contact-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                            <span>alex.carter@example.com</span>
+                        </a>
+
+                        <!-- LinkedIn Link -->
+                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="contact-btn linkedin-btn" aria-label="Visit Alex Carter's LinkedIn profile">
+                            <svg class="contact-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                                <rect x="2" y="9" width="4" height="12"></rect>
+                                <circle cx="4" cy="4" r="2"></circle>
+                            </svg>
+                            <span>LinkedIn</span>
+                        </a>
+
+                        <!-- GitHub Link -->
+                        <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="contact-btn github-btn" aria-label="Visit Alex Carter's GitHub profile">
+                            <svg class="contact-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                            </svg>
+                            <span>GitHub</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <p class="footer-text">&copy; 2026 Alex Carter. Built with vanilla HTML, CSS, and JS.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
